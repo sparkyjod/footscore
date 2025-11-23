@@ -1,0 +1,11 @@
+FootballApp/
+├── src/
+│   ├── screens/
+│   ├── components/
+│   ├── services/
+│   ├── context/
+│   ├── theme.ts
+│   └── App.tsx
+├── .env
+├── babel.config.js
+└── package.json
